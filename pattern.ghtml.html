@@ -1,0 +1,113 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    
+ </body>
+ <script>
+    // Right-angle triangle
+    
+    let str="";
+    for (let i=1; i<=10; i++){
+        for(let j=1; j<=i; j++){
+            str +="*";
+        }
+        str +="\n";
+    }
+    document.write(`<pre>${str}</pre>`);
+
+    // Inverted right-angle triangle
+
+    let str1="";
+    for(let i=1; i<=10; i++){
+        for(let j=i; j<=10; j++){
+            str1 +="*";
+        }
+        str1 +="\n";
+    }
+    document.write(`<pre>${str1}</pre>`);
+
+    //Left-aligned triangle
+    let row = 10;
+    let str2="";
+    for(let i=1; i<=row; i++){
+        for(let j=i; j<=row-1; j++){
+            str2 +=" ";
+        }
+        for(let k=1; k<=i; k++){
+            str2 +="*";
+        }
+        str2 +="\n";
+    }
+    document.write(`<pre>${str2}</pre>`);
+
+    //Inverted left-aligned triangle
+   
+    let row3 = 10;
+    let str3 = "";
+
+    for (let i = 1; i <= row3; i++) {
+        for (let k = 1; k < i; k++) {
+            str3 += " ";
+        }
+        for (let j = i; j <= row3; j++) {
+            str3 += "*";
+        }
+        str3 += "\n";
+    }
+    document.write(`<pre>${str3}</pre>`);
+
+    //Full pyramid
+
+    let str4 ="";
+    for (let i =1; i<=row; i++){
+        for(let j=1; j<=row-i; j++){
+            str4 += " ";
+        }
+        for(let k=1; k<=(2*i-1); k++){
+            str4 += "*";
+        }
+        str4 +="\n";
+    }
+    document.write(`<pre>${str4}</pre>`);
+
+    //Inverted full pyramid
+    // let str5 ="";
+    // for (let i =1; i<=row; i++){
+    //      for(let j=1; j<=row; j++){
+    //         str5 += " ";
+    //     }
+    //     for(let k=1; k<=row-1; k++){
+    //         str5 += "*";
+    //     }
+    //     str5 +="\n";
+    // }
+    // document.write(`<pre>${str5}</pre>`);
+
+    
+let str5 = "";
+
+for (let i = row; i >= 1; i--) {
+
+    // spaces
+    for (let j = 1; j <= row - i; j++) {
+        str5 += " ";
+    }
+
+    // stars
+    for (let k = 1; k <= (2 * i - 1); k++) {
+        str5 += "*";
+    }
+
+    str5 += "\n";
+}
+
+document.write(`<pre>${str5}</pre>`);
+
+
+ </script>
+ </html>
